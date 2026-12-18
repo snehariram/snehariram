@@ -5,8 +5,7 @@ I'm **Sneha Hariram**, a Data Scientist and tech enthusiast.
 ## 🌟 About Me
 - 🔭 I'm currently working on new projects
 - 🌱 I'm learning and exploring GEN AI, LLM's...
-- 💬 Ask me about...
-- ⚡ Fun fact: ...
+
 
 ## 🛠️ Skills & Languages
 - Python
